@@ -13,5 +13,5 @@
     - [7. Configuration & Logging Improvements](#7-configuration-logging-improvements)
     - [8. Concurrency & Performance](#8-concurrency-performance)
     - [9. Utility Functions](#9-utility-functions)
-  -[Contributing](#contributing)
+  - [Contributing](#contributing)
   - [License](#license)
